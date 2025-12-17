@@ -1,6 +1,10 @@
 #+title: Caps Morse
+[[http://str.gay/assets/part-of-str.gay.png]]
+
+This project is a part of the [[https://str.gay][StR collective]].
 * A fun program to display pressed keys through the caps lock light
 aka the worst keylogger ever
+
 
 * Features
 + Not actually morse /for the most part/
